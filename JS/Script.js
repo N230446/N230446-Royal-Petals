@@ -5,7 +5,6 @@ function setGreeting() {
   var now = new Date();
   var hour = now.getHours();
   var greetBox = document.getElementById("greeting-text");
-
   if (hour < 12) {
     greetBox.innerHTML = "Good Morning! Fresh flowers are ready at Royal Petals.";
   } else if (hour < 17) {
@@ -27,7 +26,6 @@ function toggleTheme() {
     bodyEl.className = "dark-theme";
   }
 }
-
 function checkForm() {
   var name = document.getElementById("name").value;
   var email = document.getElementById("email").value;
@@ -38,39 +36,31 @@ function checkForm() {
     msgBox.innerHTML = "Name must be at least 3 characters.";
     return false;
   }
-
   if (email.indexOf("@") == -1 || email.indexOf(".") == -1) {
     msgBox.innerHTML = "Enter a valid email address.";
     return false;
   }
-
   if (msg.length < 10) {
     msgBox.innerHTML = "Message must be at least 10 characters.";
     return false;
   }
-
   msgBox.innerHTML = "Thank you, " + name + "! Your enquiry is submitted.";
   return false;
 }
-
 function confirmOpen() {
   return confirm("Open this external link in a new tab?");
 }
-
 function scrollTopPage() {
   window.scrollTo(0, 0);
 }
-
 window.onscroll = function () {
   var topArea = document.getElementById("top-btn-area");
   var pos = window.pageYOffset || document.documentElement.scrollTop;
-
   if (pos > 300) {
     topArea.style.display = "block";
   } else {
     topArea.style.display = "none";
   }
-
   var i = 1;
   while (i <= 1) {
     i = i + 1;
