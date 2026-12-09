@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Royal Petal</title>
+    <link rel="stylesheet" href="CSS/Style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Royal Petal</h1>
+        <p>Flowers & Gifts-Spread Happiness!</p>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#contact">Contact</a>
+            <span>Cart: <span id="cart-count">0</span></span>
+            <button id="theme-toggle">Dark Mode</button>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Welcome to Royal Petal!</h2>
+        <p>Beautiful Flowers, Memorable Gifts.</p>
+        <a href="#products">Shop Now</a>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>We provide beautiful flowers and gifts for every occasion.</p>
+
+        <h3>Why Choose Us?</h3>
+        <ul>
+            <li>Fresh Flowers</li>
+            <li>Affordable Gifts</li>
+            <li>Fast Delivery</li>
+        </ul>
+
+        <h3>Our Services</h3>
+        <ol>
+            <li>Birthday Gifts</li>
+            <li>Wedding Bouquets</li>
+            <li>Anniversary Gifts</li>
+        </ol>
+    </section>
+
+    <section id="products">
+        <h2>Our Products</h2>
+        <div id="product-list"></div>
+    </section>
+
+    <section id="pricing">
+        <h2>Price List</h2>
+        <table border="1">
+            <tr>
+                <th>Product</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td>Rose Bouquet</td>
+                <td>₹499</td>
+            </tr>
+            <tr>
+                <td>Chocolate Hamper</td>
+                <td>₹399</td>
+            </tr>
+            <tr>
+                <td>Teddy Bear</td>
+                <td>₹299</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Our Location</h2>
+        <iframe src="https://www.google.com/maps?q=Hyderabad&output=embed"></iframe>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form id="contact-form">
+            <input type="text" id="name" placeholder="Your Name">
+            <input type="email" id="email" placeholder="Your Email">
+            <textarea id="message" placeholder="Your Message"></textarea>
+            <button type="submit">Submit</button>
+        </form>
+        <p id="form-result"></p>
+    </section>
+
+    <footer>
+        <p>© <span id="year"></span> Royal Petal</p>
+        <button id="back-to-top">Back to Top</button>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
