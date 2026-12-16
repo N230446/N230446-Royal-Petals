@@ -1,268 +1,309 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Royal Petals - Flowers and Gifts</title>
-    <link rel="icon" type="image/png" href="images/logo.png" >
+    <title>Royal Petals | Flowers & Gifts</title>
     <link rel="stylesheet" href="CSS/Style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <style>
+        .lab-banner {
+            background-color: #f7e8e8;
+            color: #641b2e;
+            text-align: center;
+            padding: 12px;
+            font-weight: 600;
+        }
+    </style>
     <script src="JS/Script.js" defer></script>
 </head>
-<body id="top">
-    <div class="top-bar">
-        <span id="greeting-text">Welcome to Royal Petals!</span>
-    </div>
-    <div class="header-box">
-        <img src="images/logo.png" alt="Royal Petals Logo" width="50" height="50">
-        <span class="brand-name">ROYAL PETALS</span>
-        <p class="tagline">
-            <i>Every petal is a memorable moment</i>
-        </p>
-        <p class="nav-links">
-            <a href="#hero">Home</a> |
-            <a href="#categories">Categories</a> |
-            <a href="#products">Products</a> |
-            <a href="#about">About</a> |
-            <a href="#pricing">Pricing</a> |
-            <a href="#find-us">Find Us</a> |
-            <a href="#contact">Contact</a> |
 
-            <span id="cart-count" class="cart-badge">Cart (0)</span>
+<body>
 
-            <input type="button" value="Theme"
-                   onclick="toggleTheme()" class="btn">
-        </p>
-    </div>
-    <div id="hero" class="hero-box">
-        <h1>Royal Petals</h1>
-        <p>
-            Fresh flowers, chocolates, soft teddies, gift baskets,
-            and birthday cakes for every special day.
-        </p>
-        <p>
-            <a href="#products" class="btn-link">Shop Now</a>
-        </p>
-        <img src="images/bouquet.jpg"
-             alt="Rose Bouquet"
-             width="320" height="220"
-             class="pic-box">
-    </div>
-    <div id="categories" class="section-box">
-        <h2>Shop by Category</h2>
-        <p>
-            <img src="images/rose.jpg" alt="Roses"
-                 width="90" height="90" class="circle-pic">
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" alt="Royal Petals Logo">
+            <h2>Royal Petals</h2>
+        </div>
 
-            <img src="images/chocolate.jpg" alt="Chocolates"
-                 width="90" height="90" class="circle-pic">
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#media">Media</a>
+            <a href="#delivery">Delivery</a>
+            <a href="#contact">Contact</a>
+        </nav>
 
-            <img src="images/teddy.jpg" alt="Teddy Bear"
-                 width="90" height="90" class="circle-pic">
+        <div class="cart-icon">
+            <i class="fa-solid fa-cart-shopping"></i>
+            Cart: <span id="cart-count">0</span>
+        </div>
+    </header>
+    <div class="lab-banner">
+        Welcome to Royal Petals – Special gifts for special moments!
+    </div>
 
-            <img src="images/basket.jpg" alt="Gift Basket"
-                 width="90" height="90" class="circle-pic">
+    <!-- Home -->
+    <section class="hero" id="home">
+        <div class="hero-content animate__animated animate__fadeInLeft">
+            <p class="small-heading">WELCOME TO ROYAL PETALS</p>
+            <h1>Every Petal is a Memorable Moment</h1>
+            <p>
+                Make every celebration beautiful with our fresh flowers,
+                chocolates and thoughtful gifts.
+            </p>
+            <a href="#products" class="main-btn">Explore Collection</a>
+        </div>
+    </section>
 
-            <img src="images/birthday.jpg" alt="Birthday Cake"
-                 width="90" height="90" class="circle-pic">
+    <!-- Categories -->
+    <section class="section">
+        <h2 class="section-title">Our Categories</h2>
+
+        <div class="category-container">
+            <div class="category-card">
+                <i class="fa-solid fa-spa"></i>
+                <h3>Flowers</h3>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-candy-cane"></i>
+                <h3>Chocolates</h3>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-paw"></i>
+                <h3>Teddy Bears</h3>
+            </div>
+
+            <div class="category-card">
+                <i class="fa-solid fa-gift"></i>
+                <h3>Gift Baskets</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="section products-section" id="products">
+        <h2 class="section-title">Our Beautiful Collection</h2>
+        <p class="section-description">
+            Choose the perfect gift for your loved ones.
         </p>
-    </div>
-    <div id="products" class="section-box warm-bg">
-        <h2>Our Flowers and Gifts</h2>
-        <p id="cart-msg" class="note-msg">
-            Click Add to Cart on any item.
-        </p>
-        <table border="1" cellpadding="8" cellspacing="0"
-               width="100%" class="main-table">
 
-            <tr>
-                <th>Photo</th>
-                <th>Name</th>
-                <th>Details</th>
-                <th>Price</th>
-                <th>Action</th>
-            </tr>
-            <tr>
-                <td><img src="images/rose.jpg" alt="Red Rose"
-                         width="80" height="65"></td>
-                <td><b>Crimson Rose Bunch</b></td>
-                <td>Fresh red roses wrapped for romantic moments.</td>
-                <td>Rs. 799</td>
-                <td><input type="button" value="Add to Cart"
-                    onclick="addToCart('Crimson Rose Bunch')" class="btn"></td>
-            </tr>
-            <tr>
-                <td><img src="images/bouquet.jpg" alt="Rose Bouquet"
-                         width="80" height="65"></td>
-                <td><b>Royal Rose Bouquet</b></td>
-                <td>Mixed roses tied with a ribbon for celebrations.</td>
-                <td>Rs. 1199</td>
-                <td><input type="button" value="Add to Cart"
-                    onclick="addToCart('Royal Rose Bouquet')" class="btn"></td>
-            </tr>
-            <tr>
-                <td><img src="images/chocolate.jpg" alt="Chocolate Box"
-                         width="80" height="65"></td>
-                <td><b>Chocolate Truffle Box</b></td>
-                <td>Sweet chocolates packed in a gift box.</td>
-                <td>Rs. 649</td>
-                <td><input type="button" value="Add to Cart"
-                    onclick="addToCart('Chocolate Truffle Box')" class="btn"></td>
-            </tr>
-            <tr>
-                <td><img src="images/teddy.jpg" alt="Teddy Bear"
-                         width="80" height="65"></td>
-                <td><b>Soft Plush Teddy</b></td>
-                <td>Cute teddy bear with a bow for sweet gifts.</td>
-                <td>Rs. 549</td>
-                <td><input type="button" value="Add to Cart"
-                    onclick="addToCart('Soft Plush Teddy')" class="btn"></td>
-            </tr>
-            <tr>
-                <td><img src="images/basket.jpg" alt="Gift Basket"
-                         width="80" height="65"></td>
-                <td><b>Celebration Gift Basket</b></td>
-                <td>Decorated hamper basket with festive items.</td>
-                <td>Rs. 1599</td>
-                <td><input type="button" value="Add to Cart"
-                    onclick="addToCart('Celebration Gift Basket')" class="btn"></td>
-            </tr>
-            <tr>
-                <td><img src="images/birthday.jpg" alt="Birthday Cake"
-                         width="80" height="65"></td>
-                <td><b>Birthday Celebration Cake</b></td>
-                <td>Frosted cake with candles for birthday parties.</td>
-                <td>Rs. 999</td>
-                <td><input type="button" value="Add to Cart"
-                    onclick="addToCart('Birthday Celebration Cake')" class="btn"></td>
-            </tr>
-        </table>
-    </div>
-    <div id="about" class="section-box">
-        <h2>About Royal Petals</h2>
-        <p>
-            Royal Petals brings fresh flowers and thoughtful gifts
-            together so every celebration feels special.
-        </p>
-        <h3>Why Choose Us</h3>
-        <ul>
-            <li>Fresh blooms arranged carefully</li>
-            <li>Neat gift wrapping and ribbons</li>
-            <li>Gifts for birthdays, anniversaries, and festivals</li>
-            <li>Helpful support for custom orders</li>
-        </ul>
-        <h3>How It Works</h3>
-        <ol>
-            <li>Pick your favourite flower or gift item.</li>
-            <li>Click Add to Cart or send an enquiry below.</li>
-            <li>Receive your gift packed and delivered on time.</li>
-        </ol>
-    </div>
-    <div id="pricing" class="section-box warm-bg">
-        <h2>Delivery Plans</h2>
-        <table border="1" cellpadding="8" cellspacing="0"
-               width="100%" class="main-table">
-            <caption>Delivery Charges and Gift Plans</caption>
-            <tr>
-                <th>Plan</th>
-                <th>Delivery Time</th>
-                <th>Wrapping</th>
-                <th>Price</th>
-            </tr>
-            <tr>
-                <td>Standard</td>
-                <td>Daytime (9 AM - 6 PM)</td>
-                <td>Ribbon and card</td>
-                <td>Rs. 49</td>
-            </tr>
-            <tr>
-                <td>Express</td>
-                <td>Selected slot</td>
-                <td>Gift box</td>
-                <td>Rs. 149</td>
-            </tr>
-            <tr>
-                <td>Midnight</td>
-                <td>Around 12:00 AM</td>
-                <td>Celebration pack</td>
-                <td>Rs. 249</td>
-            </tr>
-        </table>
-    </div>
-    <div id="find-us" class="section-box">
-        <h2>Find Us</h2>
-        <p>Visit our store location below:</p>
+        <div class="product-container">
+
+            <div class="product-card">
+                <img src="images/rose.jpg" alt="Crimson Rose Bunch">
+                <h3>Crimson Rose Bunch</h3>
+                <p class="price">₹799</p>
+                <button class="add-cart" data-name="Crimson Rose Bunch" data-price="799">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/bouquet.jpg" alt="Royal Rose Bouquet">
+                <h3>Royal Rose Bouquet</h3>
+                <p class="price">₹1199</p>
+                <button class="add-cart" data-name="Royal Rose Bouquet" data-price="1199">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/chocolate.jpg" alt="Chocolate Truffle Box">
+                <h3>Chocolate Truffle Box</h3>
+                <p class="price">₹649</p>
+                <button class="add-cart" data-name="Chocolate Truffle Box" data-price="649">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/teddy.jpg" alt="Soft Plush Teddy">
+                <h3>Soft Plush Teddy</h3>
+                <p class="price">₹549</p>
+                <button class="add-cart" data-name="Soft Plush Teddy" data-price="549">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/basket.jpg" alt="Celebration Gift Basket">
+                <h3>Celebration Gift Basket</h3>
+                <p class="price">₹1599</p>
+                <button class="add-cart" data-name="Celebration Gift Basket" data-price="1599">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/birthday.jpg" alt="Birthday Celebration Cake">
+                <h3>Birthday Celebration Cake</h3>
+                <p class="price">₹999</p>
+                <button class="add-cart" data-name="Birthday Celebration Cake" data-price="999">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section cart-section" id="cart">
+        <h2 class="section-title">Your Shopping Cart</h2>
+
+        <div id="cart-items">
+            Your cart is empty.
+        </div>
+
+        <h3>Total Amount: ₹<span id="cart-total">0</span></h3>
+
+        <button id="clear-cart" class="secondary-btn">Clear Cart</button>
+    </section>
+
+    <section class="section about-section" id="about">
+        <div class="about-content">
+            <h2 class="section-title">About Royal Petals</h2>
+            <p>
+                Royal Petals is an online flowers and gifts website created
+                to make every special occasion memorable. We offer beautiful
+                flowers, chocolates, teddy bears, gift baskets and birthday cakes.
+            </p>
+            <p>
+                Our aim is to make gifting simple, beautiful and special.
+            </p>
+        </div>
+    </section>
+
+    <section class="section media-section" id="media">
+        <h2 class="section-title">Explore Our Floral World</h2>
+
+        <div class="media-container">
+
+            <div class="media-card">
+                <h3><i class="fa-solid fa-music"></i> Royal Petals Audio</h3>
+                <p>Listen to our floral theme music.</p>
+
+                <audio controls>
+                    <source src="audio/royal-petals.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+
+            <div class="media-card">
+                <h3><i class="fa-solid fa-video"></i> Flower Arrangement Video</h3>
+                <p>Watch a beautiful flower arrangement video.</p>
+
+                <video controls poster="images/video-poster.jpg">
+                    <source src="videos/flower-arrangement.mp4" type="video/mp4">
+                    Your browser does not support the video element.
+                </video>
+            </div>
+
+        </div>
+
+        <div class="youtube-section">
+            <h3>Flower Decoration Inspiration</h3>
+
+            <iframe
+                src="https://www.youtube.com/embed/VIDEO_ID"
+                title="Flower arrangement inspiration video"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+    <section class="section" id="delivery">
+        <h2 class="section-title">Our Delivery Plans</h2>
+
+        <div class="delivery-container">
+            <div class="delivery-card">
+                <i class="fa-solid fa-truck"></i>
+                <h3>Standard Delivery</h3>
+                <p>₹49</p>
+                <p>Delivery within 3–5 days.</p>
+            </div>
+
+            <div class="delivery-card">
+                <i class="fa-solid fa-truck-fast"></i>
+                <h3>Express Delivery</h3>
+                <p>₹149</p>
+                <p>Faster delivery service.</p>
+            </div>
+
+            <div class="delivery-card">
+                <i class="fa-solid fa-moon"></i>
+                <h3>Midnight Delivery</h3>
+                <p>₹249</p>
+                <p>Make birthdays more special.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section map-section">
+        <h2 class="section-title">Find Us</h2>
+        <p>Explore flower shops in Rajam using the map below.</p>
+
         <iframe
-            title="Royal Petals Location Map"
-            src="https://www.openstreetmap.org/export/embed.html?bbox=78.4350%2C17.4150%2C78.4650%2C17.4350&amp;layer=mapnik&amp;marker=17.4250%2C78.4500"
-            width="500"
-            height="260"
-            class="pic-box">
+            src="https://www.google.com/maps?q=flower%20shops%20in%20Rajam&output=embed"
+            title="Map showing flower shops in Rajam"
+            loading="lazy">
         </iframe>
-    </div>
-    <div id="contact" class="section-box warm-bg">
-        <h2>Enquiry Form</h2>
-        <p>
-            Email:
-            <a href="mailto:orders@royalpetals.in">
-                orders@royalpetals.in
-            </a>
-        </p>
-        <p>
-            Social Links:
-            <a href="https://www.instagram.com" target="_blank"
-               onclick="return confirmOpen()">Instagram</a> |
+    </section>
 
-            <a href="https://www.linkedin.com" target="_blank"
-               onclick="return confirmOpen()">LinkedIn</a> |
+    <section class="section interaction-section">
+        <h2 class="section-title">Explore More</h2>
 
-            <a href="https://github.com" target="_blank"
-               onclick="return confirmOpen()">GitHub</a>
-        </p>
-        <form action="#" method="post" onsubmit="return checkForm()">
-            <p>
-                <label for="name">Name:</label><br>
-                <input type="text" id="name" name="name" size="35">
-            </p>
-            <p>
-                <label for="email">Email:</label><br>
-                <input type="text" id="email" name="email" size="35">
-            </p>
-            <p>
-                <label for="gift">Gift Category:</label><br>
+        <button onclick="alert('Thank you for visiting Royal Petals!')">
+            Welcome Message
+        </button>
 
-                <select id="gift" name="gift">
-                    <option value="Flowers">Flowers</option>
-                    <option value="Chocolates">Chocolates</option>
-                    <option value="Teddy">Teddy</option>
-                    <option value="Gift Basket">Gift Basket</option>
-                    <option value="Birthday Cake">Birthday Cake</option>
-                </select>
-            </p>
-            <p>
-                <label for="msg">Message:</label><br>
-                <textarea id="msg" name="msg" rows="4" cols="37"></textarea>
-            </p>
-            <p id="form-msg" class="note-msg"></p>
-            <p>
-                <input type="submit" value="Submit" class="btn">
-                <input type="reset" value="Reset" class="btn">
-            </p>
+        <button id="name-prompt-btn">
+            Personalise Your Visit
+        </button>
+
+        <p id="personal-message"></p>
+    </section>
+
+    <section class="section contact-section" id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <p>Have a question? Send us an enquiry.</p>
+
+        <form id="contact-form">
+            <input type="text" id="customer-name" placeholder="Enter your name">
+
+            <input type="email" id="customer-email" placeholder="Enter your email">
+
+            <textarea id="customer-message" placeholder="Write your message"></textarea>
+
+            <button type="submit">Submit Enquiry</button>
         </form>
-    </div>
-    <div id="footer" class="footer-box">
-        <p>
-            <script>
-                var d = new Date();
-                document.write("Copyright &copy; " +
-                    d.getFullYear() + " Royal Petals.");
-            </script>
-        </p>
+
+        <p id="form-result"></p>
+    </section>
+
+    <footer>
+        <h2>Royal Petals</h2>
         <p>Every petal is a memorable moment.</p>
-        <p>
-            <a href="#top" class="footer-link">Back to Top</a>
-        </p>
-        <p id="top-btn-area">
-            <input type="button" value="Top"
-                   onclick="scrollTopPage()" class="btn">
-        </p>
-    </div>
+
+        <div class="social-icons">
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-pinterest"></i>
+        </div>
+
+        <p>© 2026 Royal Petals. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function showInternalMessage() {
+            alert("Thank you for choosing Royal Petals!");
+        }
+    </script>
+
 </body>
 </html>
