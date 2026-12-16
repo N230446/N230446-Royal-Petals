@@ -1,5 +1,3 @@
-Replace your existing README.md content with this:
-:::writing{variant="document" id="63821"}
 # 🌹 Royal Petals – Flowers & Gifts
 
 **Every Petal Makes a Moment Special!**
