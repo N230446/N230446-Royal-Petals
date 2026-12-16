@@ -75,7 +75,7 @@ This website is hosted using **GitHub Pages**.
 
 ## 💖 Our Motto
 
-"Every petal is a memorable moment."
+##"Every petal is a memorable moment."
 
 ---
 
